@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0128-longest-consecutive-sequence](https://github.com/pragyapriyasahoo/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/pragyapriyasahoo/DSA/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/pragyapriyasahoo/DSA/tree/master/0136-single-number) |
+| [0139-word-break](https://github.com/pragyapriyasahoo/DSA/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0140-word-break-ii) |
 | [0162-find-peak-element](https://github.com/pragyapriyasahoo/DSA/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pragyapriyasahoo/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0118-pascals-triangle](https://github.com/pragyapriyasahoo/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/pragyapriyasahoo/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0139-word-break](https://github.com/pragyapriyasahoo/DSA/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0140-word-break-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/pragyapriyasahoo/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/pragyapriyasahoo/DSA/tree/master/0416-partition-equal-subset-sum) |
@@ -259,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0128-longest-consecutive-sequence](https://github.com/pragyapriyasahoo/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/pragyapriyasahoo/DSA/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/pragyapriyasahoo/DSA/tree/master/0138-copy-list-with-random-pointer) |
+| [0139-word-break](https://github.com/pragyapriyasahoo/DSA/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0140-word-break-ii) |
 | [0141-linked-list-cycle](https://github.com/pragyapriyasahoo/DSA/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/pragyapriyasahoo/DSA/tree/master/0146-lru-cache) |
@@ -292,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0079-word-search](https://github.com/pragyapriyasahoo/DSA/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/pragyapriyasahoo/DSA/tree/master/0091-decode-ways) |
 | [0127-word-ladder](https://github.com/pragyapriyasahoo/DSA/tree/master/0127-word-ladder) |
+| [0139-word-break](https://github.com/pragyapriyasahoo/DSA/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0140-word-break-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/pragyapriyasahoo/DSA/tree/master/0208-implement-trie-prefix-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pragyapriyasahoo/DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -690,6 +694,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/pragyapriyasahoo/DSA/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/pragyapriyasahoo/DSA/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0140-word-break-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/pragyapriyasahoo/DSA/tree/master/0208-implement-trie-prefix-tree) |
 ## Z Algorithm
@@ -728,6 +733,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/pragyapriyasahoo/DSA/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/pragyapriyasahoo/DSA/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0140-word-break-ii) |
 ## Longest Increasing Subsequence
 |  |
@@ -769,4 +775,8 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0743-network-delay-time](https://github.com/pragyapriyasahoo/DSA/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/pragyapriyasahoo/DSA/tree/master/1514-path-with-maximum-probability) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/pragyapriyasahoo/DSA/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
