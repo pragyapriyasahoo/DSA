@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0283-move-zeroes](https://github.com/pragyapriyasahoo/DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/pragyapriyasahoo/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/pragyapriyasahoo/DSA/tree/master/0300-longest-increasing-subsequence) |
+| [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/pragyapriyasahoo/DSA/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0347-top-k-frequent-elements](https://github.com/pragyapriyasahoo/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/pragyapriyasahoo/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0419-battleships-in-a-board](https://github.com/pragyapriyasahoo/DSA/tree/master/0419-battleships-in-a-board) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0139-word-break](https://github.com/pragyapriyasahoo/DSA/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0140-word-break-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/pragyapriyasahoo/DSA/tree/master/0300-longest-increasing-subsequence) |
+| [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/pragyapriyasahoo/DSA/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0416-partition-equal-subset-sum](https://github.com/pragyapriyasahoo/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/pragyapriyasahoo/DSA/tree/master/0494-target-sum) |
 | [0647-palindromic-substrings](https://github.com/pragyapriyasahoo/DSA/tree/master/0647-palindromic-substrings) |
