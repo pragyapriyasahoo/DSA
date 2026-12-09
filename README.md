@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1720-decode-xored-array](https://github.com/pragyapriyasahoo/DSA/tree/master/1720-decode-xored-array) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/pragyapriyasahoo/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2256-minimum-average-difference](https://github.com/pragyapriyasahoo/DSA/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3265-count-almost-equal-pairs-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3265-count-almost-equal-pairs-i) |
 | [3731-find-missing-elements](https://github.com/pragyapriyasahoo/DSA/tree/master/3731-find-missing-elements) |
 ## Two Pointers
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1436-destination-city](https://github.com/pragyapriyasahoo/DSA/tree/master/1436-destination-city) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/pragyapriyasahoo/DSA/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [1512-number-of-good-pairs](https://github.com/pragyapriyasahoo/DSA/tree/master/1512-number-of-good-pairs) |
+| [2301-match-substring-after-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3265-count-almost-equal-pairs-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3265-count-almost-equal-pairs-i) |
 | [3731-find-missing-elements](https://github.com/pragyapriyasahoo/DSA/tree/master/3731-find-missing-elements) |
 ## String
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1528-shuffle-string](https://github.com/pragyapriyasahoo/DSA/tree/master/1528-shuffle-string) |
 | [1639-number-of-ways-to-form-a-target-string-given-a-dictionary](https://github.com/pragyapriyasahoo/DSA/tree/master/1639-number-of-ways-to-form-a-target-string-given-a-dictionary) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pragyapriyasahoo/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/2301-match-substring-after-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -627,6 +630,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pragyapriyasahoo/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0572-subtree-of-another-tree](https://github.com/pragyapriyasahoo/DSA/tree/master/0572-subtree-of-another-tree) |
 | [1408-string-matching-in-an-array](https://github.com/pragyapriyasahoo/DSA/tree/master/1408-string-matching-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/2301-match-substring-after-replacement) |
 ## Hash Function
 |  |
 | ------- |
