@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1601-maximum-number-of-achievable-transfer-requests](https://github.com/pragyapriyasahoo/DSA/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/pragyapriyasahoo/DSA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1639-number-of-ways-to-form-a-target-string-given-a-dictionary](https://github.com/pragyapriyasahoo/DSA/tree/master/1639-number-of-ways-to-form-a-target-string-given-a-dictionary) |
+| [1710-maximum-units-on-a-truck](https://github.com/pragyapriyasahoo/DSA/tree/master/1710-maximum-units-on-a-truck) |
 | [1720-decode-xored-array](https://github.com/pragyapriyasahoo/DSA/tree/master/1720-decode-xored-array) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/pragyapriyasahoo/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2256-minimum-average-difference](https://github.com/pragyapriyasahoo/DSA/tree/master/2256-minimum-average-difference) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/pragyapriyasahoo/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/pragyapriyasahoo/DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/pragyapriyasahoo/DSA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
+| [1710-maximum-units-on-a-truck](https://github.com/pragyapriyasahoo/DSA/tree/master/1710-maximum-units-on-a-truck) |
 | [3265-count-almost-equal-pairs-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3265-count-almost-equal-pairs-i) |
 | [3731-find-missing-elements](https://github.com/pragyapriyasahoo/DSA/tree/master/3731-find-missing-elements) |
 ## Backtracking
@@ -737,6 +739,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0455-assign-cookies](https://github.com/pragyapriyasahoo/DSA/tree/master/0455-assign-cookies) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/pragyapriyasahoo/DSA/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/pragyapriyasahoo/DSA/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
+| [1710-maximum-units-on-a-truck](https://github.com/pragyapriyasahoo/DSA/tree/master/1710-maximum-units-on-a-truck) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pragyapriyasahoo/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Combinatorics
 |  |
