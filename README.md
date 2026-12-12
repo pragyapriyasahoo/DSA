@@ -323,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0020-valid-parentheses](https://github.com/pragyapriyasahoo/DSA/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pragyapriyasahoo/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/pragyapriyasahoo/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0043-multiply-strings](https://github.com/pragyapriyasahoo/DSA/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/pragyapriyasahoo/DSA/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/pragyapriyasahoo/DSA/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/pragyapriyasahoo/DSA/tree/master/0076-minimum-window-substring) |
@@ -361,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/pragyapriyasahoo/DSA/tree/master/0007-reverse-integer) |
+| [0043-multiply-strings](https://github.com/pragyapriyasahoo/DSA/tree/master/0043-multiply-strings) |
 | [0062-unique-paths](https://github.com/pragyapriyasahoo/DSA/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/pragyapriyasahoo/DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/pragyapriyasahoo/DSA/tree/master/0070-climbing-stairs) |
@@ -386,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/pragyapriyasahoo/DSA/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/pragyapriyasahoo/DSA/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0412-fizz-buzz](https://github.com/pragyapriyasahoo/DSA/tree/master/0412-fizz-buzz) |
