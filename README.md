@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/pragyapriyasahoo/DSA/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2295-replace-elements-in-an-array](https://github.com/pragyapriyasahoo/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/2301-match-substring-after-replacement) |
+| [2966-divide-array-into-arrays-with-max-difference](https://github.com/pragyapriyasahoo/DSA/tree/master/2966-divide-array-into-arrays-with-max-difference) |
 | [3265-count-almost-equal-pairs-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3265-count-almost-equal-pairs-i) |
 | [3731-find-missing-elements](https://github.com/pragyapriyasahoo/DSA/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/pragyapriyasahoo/DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/pragyapriyasahoo/DSA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1710-maximum-units-on-a-truck](https://github.com/pragyapriyasahoo/DSA/tree/master/1710-maximum-units-on-a-truck) |
+| [2966-divide-array-into-arrays-with-max-difference](https://github.com/pragyapriyasahoo/DSA/tree/master/2966-divide-array-into-arrays-with-max-difference) |
 | [3265-count-almost-equal-pairs-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3265-count-almost-equal-pairs-i) |
 | [3731-find-missing-elements](https://github.com/pragyapriyasahoo/DSA/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -805,6 +807,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/pragyapriyasahoo/DSA/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1710-maximum-units-on-a-truck](https://github.com/pragyapriyasahoo/DSA/tree/master/1710-maximum-units-on-a-truck) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pragyapriyasahoo/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2966-divide-array-into-arrays-with-max-difference](https://github.com/pragyapriyasahoo/DSA/tree/master/2966-divide-array-into-arrays-with-max-difference) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Combinatorics
 |  |
