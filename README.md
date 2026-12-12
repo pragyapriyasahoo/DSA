@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2301-match-substring-after-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3265-count-almost-equal-pairs-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3265-count-almost-equal-pairs-i) |
 | [3731-find-missing-elements](https://github.com/pragyapriyasahoo/DSA/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1710-maximum-units-on-a-truck](https://github.com/pragyapriyasahoo/DSA/tree/master/1710-maximum-units-on-a-truck) |
 | [3265-count-almost-equal-pairs-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3265-count-almost-equal-pairs-i) |
 | [3731-find-missing-elements](https://github.com/pragyapriyasahoo/DSA/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Backtracking
 |  |
 | ------- |
@@ -365,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/pragyapriyasahoo/DSA/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2235-add-two-integers](https://github.com/pragyapriyasahoo/DSA/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/pragyapriyasahoo/DSA/tree/master/2469-convert-the-temperature) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3870-count-commas-in-range](https://github.com/pragyapriyasahoo/DSA/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/3871-count-commas-in-range-ii) |
 ## Simulation
@@ -759,6 +762,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/pragyapriyasahoo/DSA/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1710-maximum-units-on-a-truck](https://github.com/pragyapriyasahoo/DSA/tree/master/1710-maximum-units-on-a-truck) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pragyapriyasahoo/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Combinatorics
 |  |
 | ------- |
