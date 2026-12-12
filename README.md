@@ -228,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0010-regular-expression-matching](https://github.com/pragyapriyasahoo/DSA/tree/master/0010-regular-expression-matching) |
 | [0042-trapping-rain-water](https://github.com/pragyapriyasahoo/DSA/tree/master/0042-trapping-rain-water) |
+| [0044-wildcard-matching](https://github.com/pragyapriyasahoo/DSA/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/pragyapriyasahoo/DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/pragyapriyasahoo/DSA/tree/master/0055-jump-game) |
@@ -324,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pragyapriyasahoo/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/pragyapriyasahoo/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0043-multiply-strings](https://github.com/pragyapriyasahoo/DSA/tree/master/0043-multiply-strings) |
+| [0044-wildcard-matching](https://github.com/pragyapriyasahoo/DSA/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/pragyapriyasahoo/DSA/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/pragyapriyasahoo/DSA/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/pragyapriyasahoo/DSA/tree/master/0076-minimum-window-substring) |
@@ -577,6 +579,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0010-regular-expression-matching](https://github.com/pragyapriyasahoo/DSA/tree/master/0010-regular-expression-matching) |
 | [0021-merge-two-sorted-lists](https://github.com/pragyapriyasahoo/DSA/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/pragyapriyasahoo/DSA/tree/master/0025-reverse-nodes-in-k-group) |
+| [0044-wildcard-matching](https://github.com/pragyapriyasahoo/DSA/tree/master/0044-wildcard-matching) |
 | [0203-remove-linked-list-elements](https://github.com/pragyapriyasahoo/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/pragyapriyasahoo/DSA/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/pragyapriyasahoo/DSA/tree/master/0231-power-of-two) |
@@ -773,6 +776,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/pragyapriyasahoo/DSA/tree/master/0011-container-with-most-water) |
+| [0044-wildcard-matching](https://github.com/pragyapriyasahoo/DSA/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/pragyapriyasahoo/DSA/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/pragyapriyasahoo/DSA/tree/master/0455-assign-cookies) |
