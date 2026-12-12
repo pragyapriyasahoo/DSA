@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0055-jump-game](https://github.com/pragyapriyasahoo/DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/pragyapriyasahoo/DSA/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/pragyapriyasahoo/DSA/tree/master/0057-insert-interval) |
+| [0059-spiral-matrix-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0075-sort-colors](https://github.com/pragyapriyasahoo/DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/pragyapriyasahoo/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/pragyapriyasahoo/DSA/tree/master/0079-word-search) |
@@ -380,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/pragyapriyasahoo/DSA/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0412-fizz-buzz](https://github.com/pragyapriyasahoo/DSA/tree/master/0412-fizz-buzz) |
 | [0566-reshape-the-matrix](https://github.com/pragyapriyasahoo/DSA/tree/master/0566-reshape-the-matrix) |
 | [0735-asteroid-collision](https://github.com/pragyapriyasahoo/DSA/tree/master/0735-asteroid-collision) |
@@ -393,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/pragyapriyasahoo/DSA/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0079-word-search](https://github.com/pragyapriyasahoo/DSA/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/pragyapriyasahoo/DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/pragyapriyasahoo/DSA/tree/master/0200-number-of-islands) |
