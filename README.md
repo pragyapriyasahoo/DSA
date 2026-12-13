@@ -363,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1436-destination-city](https://github.com/pragyapriyasahoo/DSA/tree/master/1436-destination-city) |
 | [1528-shuffle-string](https://github.com/pragyapriyasahoo/DSA/tree/master/1528-shuffle-string) |
 | [1639-number-of-ways-to-form-a-target-string-given-a-dictionary](https://github.com/pragyapriyasahoo/DSA/tree/master/1639-number-of-ways-to-form-a-target-string-given-a-dictionary) |
+| [1844-replace-all-digits-with-characters](https://github.com/pragyapriyasahoo/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pragyapriyasahoo/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pragyapriyasahoo/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
