@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0525-contiguous-array](https://github.com/pragyapriyasahoo/DSA/tree/master/0525-contiguous-array) |
 | [0566-reshape-the-matrix](https://github.com/pragyapriyasahoo/DSA/tree/master/0566-reshape-the-matrix) |
 | [0622-design-circular-queue](https://github.com/pragyapriyasahoo/DSA/tree/master/0622-design-circular-queue) |
+| [0721-accounts-merge](https://github.com/pragyapriyasahoo/DSA/tree/master/0721-accounts-merge) |
 | [0735-asteroid-collision](https://github.com/pragyapriyasahoo/DSA/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/pragyapriyasahoo/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [0832-flipping-an-image](https://github.com/pragyapriyasahoo/DSA/tree/master/0832-flipping-an-image) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0295-find-median-from-data-stream](https://github.com/pragyapriyasahoo/DSA/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/pragyapriyasahoo/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0455-assign-cookies](https://github.com/pragyapriyasahoo/DSA/tree/master/0455-assign-cookies) |
+| [0721-accounts-merge](https://github.com/pragyapriyasahoo/DSA/tree/master/0721-accounts-merge) |
 | [0905-sort-array-by-parity](https://github.com/pragyapriyasahoo/DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/pragyapriyasahoo/DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -322,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0424-longest-repeating-character-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/pragyapriyasahoo/DSA/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/pragyapriyasahoo/DSA/tree/master/0525-contiguous-array) |
+| [0721-accounts-merge](https://github.com/pragyapriyasahoo/DSA/tree/master/0721-accounts-merge) |
 | [1202-smallest-string-with-swaps](https://github.com/pragyapriyasahoo/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/pragyapriyasahoo/DSA/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/pragyapriyasahoo/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -361,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0424-longest-repeating-character-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0556-next-greater-element-iii](https://github.com/pragyapriyasahoo/DSA/tree/master/0556-next-greater-element-iii) |
 | [0647-palindromic-substrings](https://github.com/pragyapriyasahoo/DSA/tree/master/0647-palindromic-substrings) |
+| [0721-accounts-merge](https://github.com/pragyapriyasahoo/DSA/tree/master/0721-accounts-merge) |
 | [0844-backspace-string-compare](https://github.com/pragyapriyasahoo/DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/pragyapriyasahoo/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1202-smallest-string-with-swaps](https://github.com/pragyapriyasahoo/DSA/tree/master/1202-smallest-string-with-swaps) |
@@ -556,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0547-number-of-provinces](https://github.com/pragyapriyasahoo/DSA/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/pragyapriyasahoo/DSA/tree/master/0572-subtree-of-another-tree) |
 | [0617-merge-two-binary-trees](https://github.com/pragyapriyasahoo/DSA/tree/master/0617-merge-two-binary-trees) |
+| [0721-accounts-merge](https://github.com/pragyapriyasahoo/DSA/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/pragyapriyasahoo/DSA/tree/master/0743-network-delay-time) |
 | [0834-sum-of-distances-in-tree](https://github.com/pragyapriyasahoo/DSA/tree/master/0834-sum-of-distances-in-tree) |
 | [0841-keys-and-rooms](https://github.com/pragyapriyasahoo/DSA/tree/master/0841-keys-and-rooms) |
@@ -585,6 +590,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0310-minimum-height-trees](https://github.com/pragyapriyasahoo/DSA/tree/master/0310-minimum-height-trees) |
 | [0547-number-of-provinces](https://github.com/pragyapriyasahoo/DSA/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/pragyapriyasahoo/DSA/tree/master/0617-merge-two-binary-trees) |
+| [0721-accounts-merge](https://github.com/pragyapriyasahoo/DSA/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/pragyapriyasahoo/DSA/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/pragyapriyasahoo/DSA/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/pragyapriyasahoo/DSA/tree/master/0994-rotting-oranges) |
@@ -600,6 +606,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0130-surrounded-regions](https://github.com/pragyapriyasahoo/DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/pragyapriyasahoo/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/pragyapriyasahoo/DSA/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/pragyapriyasahoo/DSA/tree/master/0721-accounts-merge) |
 | [1202-smallest-string-with-swaps](https://github.com/pragyapriyasahoo/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/pragyapriyasahoo/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Recursion
