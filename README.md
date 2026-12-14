@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/pragyapriyasahoo/DSA/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2295-replace-elements-in-an-array](https://github.com/pragyapriyasahoo/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/2301-match-substring-after-replacement) |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/pragyapriyasahoo/DSA/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/pragyapriyasahoo/DSA/tree/master/2966-divide-array-into-arrays-with-max-difference) |
 | [3265-count-almost-equal-pairs-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3265-count-almost-equal-pairs-i) |
 | [3731-find-missing-elements](https://github.com/pragyapriyasahoo/DSA/tree/master/3731-find-missing-elements) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1720-decode-xored-array](https://github.com/pragyapriyasahoo/DSA/tree/master/1720-decode-xored-array) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/pragyapriyasahoo/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/pragyapriyasahoo/DSA/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/pragyapriyasahoo/DSA/tree/master/2433-find-the-original-array-of-prefix-xor) |
 ## Enumeration
 |  |
 | ------- |
