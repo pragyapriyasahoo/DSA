@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1710-maximum-units-on-a-truck](https://github.com/pragyapriyasahoo/DSA/tree/master/1710-maximum-units-on-a-truck) |
 | [1720-decode-xored-array](https://github.com/pragyapriyasahoo/DSA/tree/master/1720-decode-xored-array) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/pragyapriyasahoo/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/pragyapriyasahoo/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/pragyapriyasahoo/DSA/tree/master/2256-minimum-average-difference) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/pragyapriyasahoo/DSA/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2295-replace-elements-in-an-array](https://github.com/pragyapriyasahoo/DSA/tree/master/2295-replace-elements-in-an-array) |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/pragyapriyasahoo/DSA/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1639-number-of-ways-to-form-a-target-string-given-a-dictionary](https://github.com/pragyapriyasahoo/DSA/tree/master/1639-number-of-ways-to-form-a-target-string-given-a-dictionary) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pragyapriyasahoo/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/pragyapriyasahoo/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3335-total-characters-in-string-after-transformations-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3335-total-characters-in-string-after-transformations-i) |
 ## Stack
 |  |
@@ -451,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1476-subrectangle-queries](https://github.com/pragyapriyasahoo/DSA/tree/master/1476-subrectangle-queries) |
 | [1572-matrix-diagonal-sum](https://github.com/pragyapriyasahoo/DSA/tree/master/1572-matrix-diagonal-sum) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/pragyapriyasahoo/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/pragyapriyasahoo/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Bucket Sort
 |  |
 | ------- |
