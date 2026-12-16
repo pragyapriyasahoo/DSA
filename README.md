@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1572-matrix-diagonal-sum](https://github.com/pragyapriyasahoo/DSA/tree/master/1572-matrix-diagonal-sum) |
 | [1601-maximum-number-of-achievable-transfer-requests](https://github.com/pragyapriyasahoo/DSA/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/pragyapriyasahoo/DSA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
+| [1626-best-team-with-no-conflicts](https://github.com/pragyapriyasahoo/DSA/tree/master/1626-best-team-with-no-conflicts) |
 | [1639-number-of-ways-to-form-a-target-string-given-a-dictionary](https://github.com/pragyapriyasahoo/DSA/tree/master/1639-number-of-ways-to-form-a-target-string-given-a-dictionary) |
 | [1710-maximum-units-on-a-truck](https://github.com/pragyapriyasahoo/DSA/tree/master/1710-maximum-units-on-a-truck) |
 | [1720-decode-xored-array](https://github.com/pragyapriyasahoo/DSA/tree/master/1720-decode-xored-array) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/pragyapriyasahoo/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/pragyapriyasahoo/DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/pragyapriyasahoo/DSA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
+| [1626-best-team-with-no-conflicts](https://github.com/pragyapriyasahoo/DSA/tree/master/1626-best-team-with-no-conflicts) |
 | [1710-maximum-units-on-a-truck](https://github.com/pragyapriyasahoo/DSA/tree/master/1710-maximum-units-on-a-truck) |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/pragyapriyasahoo/DSA/tree/master/2966-divide-array-into-arrays-with-max-difference) |
 | [3265-count-almost-equal-pairs-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3265-count-almost-equal-pairs-i) |
@@ -266,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0746-min-cost-climbing-stairs](https://github.com/pragyapriyasahoo/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [0834-sum-of-distances-in-tree](https://github.com/pragyapriyasahoo/DSA/tree/master/0834-sum-of-distances-in-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/pragyapriyasahoo/DSA/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [1626-best-team-with-no-conflicts](https://github.com/pragyapriyasahoo/DSA/tree/master/1626-best-team-with-no-conflicts) |
 | [1639-number-of-ways-to-form-a-target-string-given-a-dictionary](https://github.com/pragyapriyasahoo/DSA/tree/master/1639-number-of-ways-to-form-a-target-string-given-a-dictionary) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pragyapriyasahoo/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pragyapriyasahoo/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -846,6 +849,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/pragyapriyasahoo/DSA/tree/master/0300-longest-increasing-subsequence) |
+| [1626-best-team-with-no-conflicts](https://github.com/pragyapriyasahoo/DSA/tree/master/1626-best-team-with-no-conflicts) |
 ## Quickselect
 |  |
 | ------- |
