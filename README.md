@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0721-accounts-merge](https://github.com/pragyapriyasahoo/DSA/tree/master/0721-accounts-merge) |
 | [0735-asteroid-collision](https://github.com/pragyapriyasahoo/DSA/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/pragyapriyasahoo/DSA/tree/master/0746-min-cost-climbing-stairs) |
+| [0804-unique-morse-code-words](https://github.com/pragyapriyasahoo/DSA/tree/master/0804-unique-morse-code-words) |
 | [0832-flipping-an-image](https://github.com/pragyapriyasahoo/DSA/tree/master/0832-flipping-an-image) |
 | [0860-lemonade-change](https://github.com/pragyapriyasahoo/DSA/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/pragyapriyasahoo/DSA/tree/master/0867-transpose-matrix) |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0496-next-greater-element-i](https://github.com/pragyapriyasahoo/DSA/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/pragyapriyasahoo/DSA/tree/master/0525-contiguous-array) |
 | [0721-accounts-merge](https://github.com/pragyapriyasahoo/DSA/tree/master/0721-accounts-merge) |
+| [0804-unique-morse-code-words](https://github.com/pragyapriyasahoo/DSA/tree/master/0804-unique-morse-code-words) |
 | [1202-smallest-string-with-swaps](https://github.com/pragyapriyasahoo/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/pragyapriyasahoo/DSA/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/pragyapriyasahoo/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -367,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0556-next-greater-element-iii](https://github.com/pragyapriyasahoo/DSA/tree/master/0556-next-greater-element-iii) |
 | [0647-palindromic-substrings](https://github.com/pragyapriyasahoo/DSA/tree/master/0647-palindromic-substrings) |
 | [0721-accounts-merge](https://github.com/pragyapriyasahoo/DSA/tree/master/0721-accounts-merge) |
+| [0804-unique-morse-code-words](https://github.com/pragyapriyasahoo/DSA/tree/master/0804-unique-morse-code-words) |
 | [0844-backspace-string-compare](https://github.com/pragyapriyasahoo/DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/pragyapriyasahoo/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1202-smallest-string-with-swaps](https://github.com/pragyapriyasahoo/DSA/tree/master/1202-smallest-string-with-swaps) |
