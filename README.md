@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3265-count-almost-equal-pairs-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3265-count-almost-equal-pairs-i) |
 | [3731-find-missing-elements](https://github.com/pragyapriyasahoo/DSA/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3826-minimum-partition-score](https://github.com/pragyapriyasahoo/DSA/tree/master/3826-minimum-partition-score) |
 ## Two Pointers
 |  |
 | ------- |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/pragyapriyasahoo/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/pragyapriyasahoo/DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/pragyapriyasahoo/DSA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
+| [3826-minimum-partition-score](https://github.com/pragyapriyasahoo/DSA/tree/master/3826-minimum-partition-score) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pragyapriyasahoo/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pragyapriyasahoo/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3335-total-characters-in-string-after-transformations-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3335-total-characters-in-string-after-transformations-i) |
+| [3826-minimum-partition-score](https://github.com/pragyapriyasahoo/DSA/tree/master/3826-minimum-partition-score) |
 ## Stack
 |  |
 | ------- |
@@ -302,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1422-maximum-score-after-splitting-a-string](https://github.com/pragyapriyasahoo/DSA/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1480-running-sum-of-1d-array](https://github.com/pragyapriyasahoo/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [2256-minimum-average-difference](https://github.com/pragyapriyasahoo/DSA/tree/master/2256-minimum-average-difference) |
+| [3826-minimum-partition-score](https://github.com/pragyapriyasahoo/DSA/tree/master/3826-minimum-partition-score) |
 ## Hash Table
 |  |
 | ------- |
@@ -509,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/pragyapriyasahoo/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/pragyapriyasahoo/DSA/tree/master/0622-design-circular-queue) |
+| [3826-minimum-partition-score](https://github.com/pragyapriyasahoo/DSA/tree/master/3826-minimum-partition-score) |
 ## Data Stream
 |  |
 | ------- |
@@ -739,6 +744,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0191-number-of-1-bits](https://github.com/pragyapriyasahoo/DSA/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/pragyapriyasahoo/DSA/tree/master/0347-top-k-frequent-elements) |
+| [3826-minimum-partition-score](https://github.com/pragyapriyasahoo/DSA/tree/master/3826-minimum-partition-score) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -895,4 +901,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0052-n-queens-ii) |
+## Monotonic Queue
+|  |
+| ------- |
+| [3826-minimum-partition-score](https://github.com/pragyapriyasahoo/DSA/tree/master/3826-minimum-partition-score) |
 <!---LeetCode Topics End-->
