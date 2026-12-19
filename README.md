@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1710-maximum-units-on-a-truck](https://github.com/pragyapriyasahoo/DSA/tree/master/1710-maximum-units-on-a-truck) |
 | [1720-decode-xored-array](https://github.com/pragyapriyasahoo/DSA/tree/master/1720-decode-xored-array) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/pragyapriyasahoo/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/pragyapriyasahoo/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pragyapriyasahoo/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/pragyapriyasahoo/DSA/tree/master/2256-minimum-average-difference) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/pragyapriyasahoo/DSA/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0905-sort-array-by-parity](https://github.com/pragyapriyasahoo/DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/pragyapriyasahoo/DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/pragyapriyasahoo/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
 | ------- |
@@ -388,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1528-shuffle-string](https://github.com/pragyapriyasahoo/DSA/tree/master/1528-shuffle-string) |
 | [1639-number-of-ways-to-form-a-target-string-given-a-dictionary](https://github.com/pragyapriyasahoo/DSA/tree/master/1639-number-of-ways-to-form-a-target-string-given-a-dictionary) |
 | [1844-replace-all-digits-with-characters](https://github.com/pragyapriyasahoo/DSA/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/pragyapriyasahoo/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pragyapriyasahoo/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3335-total-characters-in-string-after-transformations-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3335-total-characters-in-string-after-transformations-i) |
