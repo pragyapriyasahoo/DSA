@@ -284,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/pragyapriyasahoo/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pragyapriyasahoo/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pragyapriyasahoo/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/pragyapriyasahoo/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3335-total-characters-in-string-after-transformations-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3335-total-characters-in-string-after-transformations-i) |
 | [3826-minimum-partition-score](https://github.com/pragyapriyasahoo/DSA/tree/master/3826-minimum-partition-score) |
 ## Stack
@@ -354,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1436-destination-city](https://github.com/pragyapriyasahoo/DSA/tree/master/1436-destination-city) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/pragyapriyasahoo/DSA/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [1512-number-of-good-pairs](https://github.com/pragyapriyasahoo/DSA/tree/master/1512-number-of-good-pairs) |
+| [2262-total-appeal-of-a-string](https://github.com/pragyapriyasahoo/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/pragyapriyasahoo/DSA/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2295-replace-elements-in-an-array](https://github.com/pragyapriyasahoo/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/2301-match-substring-after-replacement) |
@@ -404,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pragyapriyasahoo/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/pragyapriyasahoo/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pragyapriyasahoo/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/pragyapriyasahoo/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3335-total-characters-in-string-after-transformations-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3335-total-characters-in-string-after-transformations-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pragyapriyasahoo/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
