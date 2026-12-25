@@ -221,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0268-missing-number](https://github.com/pragyapriyasahoo/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/pragyapriyasahoo/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/pragyapriyasahoo/DSA/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0832-flipping-an-image](https://github.com/pragyapriyasahoo/DSA/tree/master/0832-flipping-an-image) |
 | [1486-xor-operation-in-an-array](https://github.com/pragyapriyasahoo/DSA/tree/master/1486-xor-operation-in-an-array) |
 | [1601-maximum-number-of-achievable-transfer-requests](https://github.com/pragyapriyasahoo/DSA/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
@@ -436,6 +437,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0342-power-of-four](https://github.com/pragyapriyasahoo/DSA/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/pragyapriyasahoo/DSA/tree/master/0412-fizz-buzz) |
 | [0556-next-greater-element-iii](https://github.com/pragyapriyasahoo/DSA/tree/master/0556-next-greater-element-iii) |
+| [0672-bulb-switcher-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/pragyapriyasahoo/DSA/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/pragyapriyasahoo/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/pragyapriyasahoo/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -595,6 +597,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0547-number-of-provinces](https://github.com/pragyapriyasahoo/DSA/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/pragyapriyasahoo/DSA/tree/master/0572-subtree-of-another-tree) |
 | [0617-merge-two-binary-trees](https://github.com/pragyapriyasahoo/DSA/tree/master/0617-merge-two-binary-trees) |
+| [0672-bulb-switcher-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/pragyapriyasahoo/DSA/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/pragyapriyasahoo/DSA/tree/master/0743-network-delay-time) |
 | [0834-sum-of-distances-in-tree](https://github.com/pragyapriyasahoo/DSA/tree/master/0834-sum-of-distances-in-tree) |
@@ -625,6 +628,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0310-minimum-height-trees](https://github.com/pragyapriyasahoo/DSA/tree/master/0310-minimum-height-trees) |
 | [0547-number-of-provinces](https://github.com/pragyapriyasahoo/DSA/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/pragyapriyasahoo/DSA/tree/master/0617-merge-two-binary-trees) |
+| [0672-bulb-switcher-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/pragyapriyasahoo/DSA/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/pragyapriyasahoo/DSA/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/pragyapriyasahoo/DSA/tree/master/0841-keys-and-rooms) |
