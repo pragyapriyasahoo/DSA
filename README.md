@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2295-replace-elements-in-an-array](https://github.com/pragyapriyasahoo/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/pragyapriyasahoo/DSA/tree/master/2433-find-the-original-array-of-prefix-xor) |
+| [2527-find-xor-beauty-of-array](https://github.com/pragyapriyasahoo/DSA/tree/master/2527-find-xor-beauty-of-array) |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/pragyapriyasahoo/DSA/tree/master/2966-divide-array-into-arrays-with-max-difference) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/pragyapriyasahoo/DSA/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3265-count-almost-equal-pairs-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3265-count-almost-equal-pairs-i) |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/pragyapriyasahoo/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/pragyapriyasahoo/DSA/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/pragyapriyasahoo/DSA/tree/master/2433-find-the-original-array-of-prefix-xor) |
+| [2527-find-xor-beauty-of-array](https://github.com/pragyapriyasahoo/DSA/tree/master/2527-find-xor-beauty-of-array) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pragyapriyasahoo/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Enumeration
 |  |
@@ -460,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1840-maximum-building-height](https://github.com/pragyapriyasahoo/DSA/tree/master/1840-maximum-building-height) |
 | [2235-add-two-integers](https://github.com/pragyapriyasahoo/DSA/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/pragyapriyasahoo/DSA/tree/master/2469-convert-the-temperature) |
+| [2527-find-xor-beauty-of-array](https://github.com/pragyapriyasahoo/DSA/tree/master/2527-find-xor-beauty-of-array) |
 | [3335-total-characters-in-string-after-transformations-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3335-total-characters-in-string-after-transformations-i) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/3700-number-of-zigzag-arrays-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
