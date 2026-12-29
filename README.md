@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/pragyapriyasahoo/DSA/tree/master/2966-divide-array-into-arrays-with-max-difference) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/pragyapriyasahoo/DSA/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3265-count-almost-equal-pairs-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3265-count-almost-equal-pairs-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pragyapriyasahoo/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3731-find-missing-elements](https://github.com/pragyapriyasahoo/DSA/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3826-minimum-partition-score](https://github.com/pragyapriyasahoo/DSA/tree/master/3826-minimum-partition-score) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/pragyapriyasahoo/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/pragyapriyasahoo/DSA/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/pragyapriyasahoo/DSA/tree/master/2433-find-the-original-array-of-prefix-xor) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pragyapriyasahoo/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Enumeration
 |  |
 | ------- |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pragyapriyasahoo/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/pragyapriyasahoo/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3335-total-characters-in-string-after-transformations-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3335-total-characters-in-string-after-transformations-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pragyapriyasahoo/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3826-minimum-partition-score](https://github.com/pragyapriyasahoo/DSA/tree/master/3826-minimum-partition-score) |
 ## Stack
 |  |
@@ -747,12 +750,14 @@ A collection of LeetCode questions to ace the coding interview!
 | [0841-keys-and-rooms](https://github.com/pragyapriyasahoo/DSA/tree/master/0841-keys-and-rooms) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/pragyapriyasahoo/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1514-path-with-maximum-probability](https://github.com/pragyapriyasahoo/DSA/tree/master/1514-path-with-maximum-probability) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pragyapriyasahoo/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/pragyapriyasahoo/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/pragyapriyasahoo/DSA/tree/master/0310-minimum-height-trees) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pragyapriyasahoo/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## String Matching
 |  |
 | ------- |
@@ -938,4 +943,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3826-minimum-partition-score](https://github.com/pragyapriyasahoo/DSA/tree/master/3826-minimum-partition-score) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pragyapriyasahoo/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
