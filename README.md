@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0525-contiguous-array](https://github.com/pragyapriyasahoo/DSA/tree/master/0525-contiguous-array) |
 | [0566-reshape-the-matrix](https://github.com/pragyapriyasahoo/DSA/tree/master/0566-reshape-the-matrix) |
 | [0622-design-circular-queue](https://github.com/pragyapriyasahoo/DSA/tree/master/0622-design-circular-queue) |
+| [0638-shopping-offers](https://github.com/pragyapriyasahoo/DSA/tree/master/0638-shopping-offers) |
 | [0721-accounts-merge](https://github.com/pragyapriyasahoo/DSA/tree/master/0721-accounts-merge) |
 | [0735-asteroid-collision](https://github.com/pragyapriyasahoo/DSA/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/pragyapriyasahoo/DSA/tree/master/0746-min-cost-climbing-stairs) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0090-subsets-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0090-subsets-ii) |
 | [0140-word-break-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0140-word-break-ii) |
 | [0494-target-sum](https://github.com/pragyapriyasahoo/DSA/tree/master/0494-target-sum) |
+| [0638-shopping-offers](https://github.com/pragyapriyasahoo/DSA/tree/master/0638-shopping-offers) |
 | [1601-maximum-number-of-achievable-transfer-requests](https://github.com/pragyapriyasahoo/DSA/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
 ## Bit Manipulation
 |  |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0268-missing-number](https://github.com/pragyapriyasahoo/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/pragyapriyasahoo/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/pragyapriyasahoo/DSA/tree/master/0342-power-of-four) |
+| [0638-shopping-offers](https://github.com/pragyapriyasahoo/DSA/tree/master/0638-shopping-offers) |
 | [0672-bulb-switcher-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0832-flipping-an-image](https://github.com/pragyapriyasahoo/DSA/tree/master/0832-flipping-an-image) |
 | [1486-xor-operation-in-an-array](https://github.com/pragyapriyasahoo/DSA/tree/master/1486-xor-operation-in-an-array) |
@@ -280,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/pragyapriyasahoo/DSA/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0416-partition-equal-subset-sum](https://github.com/pragyapriyasahoo/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/pragyapriyasahoo/DSA/tree/master/0494-target-sum) |
+| [0638-shopping-offers](https://github.com/pragyapriyasahoo/DSA/tree/master/0638-shopping-offers) |
 | [0647-palindromic-substrings](https://github.com/pragyapriyasahoo/DSA/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/pragyapriyasahoo/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [0834-sum-of-distances-in-tree](https://github.com/pragyapriyasahoo/DSA/tree/master/0834-sum-of-distances-in-tree) |
@@ -897,6 +901,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0070-climbing-stairs](https://github.com/pragyapriyasahoo/DSA/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/pragyapriyasahoo/DSA/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/0140-word-break-ii) |
+| [0638-shopping-offers](https://github.com/pragyapriyasahoo/DSA/tree/master/0638-shopping-offers) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -911,6 +916,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/pragyapriyasahoo/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/pragyapriyasahoo/DSA/tree/master/0494-target-sum) |
+| [0638-shopping-offers](https://github.com/pragyapriyasahoo/DSA/tree/master/0638-shopping-offers) |
 ## 0-1 Knapsack
 |  |
 | ------- |
@@ -954,5 +960,10 @@ A collection of LeetCode questions to ace the coding interview!
 ## Bitmask
 |  |
 | ------- |
+| [0638-shopping-offers](https://github.com/pragyapriyasahoo/DSA/tree/master/0638-shopping-offers) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pragyapriyasahoo/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0638-shopping-offers](https://github.com/pragyapriyasahoo/DSA/tree/master/0638-shopping-offers) |
 <!---LeetCode Topics End-->
