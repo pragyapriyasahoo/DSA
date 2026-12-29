@@ -1,0 +1,30 @@
+class Solution {
+public:
+    int maxProfit(int n, vector<vector<int>>& edges, vector<int>& score) {
+        vector<int> pre(n, 0);
+        for (const auto& e : edges) {
+            pre[e[1]] |= (1 << e[0]);
+        }
+
+        int total = 1 << n;
+        vector<int> dp(total, -1);
+        dp[0] = 0;
+
+        for (int mask = 0; mask < total; ++mask) {
+            if (dp[mask] == -1) continue;
+            int pos = __builtin_popcount(mask) + 1;
+            for (int i = 0; i < n; ++i) {
+                if (!(mask & (1 << i)) && (mask & pre[i]) == pre[i]) {
+                    int nmask = mask | (1 << i);
+                    int val = dp[mask] + pos * score[i];
+                    if (val > dp[nmask]) {
+                        dp[nmask] = val;
+                    }
+                }
+            }
+        }
+
+        return dp[total - 1];
+        
+    }
+};
