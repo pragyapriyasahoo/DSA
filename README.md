@@ -292,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2262-total-appeal-of-a-string](https://github.com/pragyapriyasahoo/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3335-total-characters-in-string-after-transformations-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3335-total-characters-in-string-after-transformations-i) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pragyapriyasahoo/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [3700-number-of-zigzag-arrays-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/3700-number-of-zigzag-arrays-ii) |
 | [3826-minimum-partition-score](https://github.com/pragyapriyasahoo/DSA/tree/master/3826-minimum-partition-score) |
 ## Stack
 |  |
@@ -456,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2235-add-two-integers](https://github.com/pragyapriyasahoo/DSA/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/pragyapriyasahoo/DSA/tree/master/2469-convert-the-temperature) |
 | [3335-total-characters-in-string-after-transformations-i](https://github.com/pragyapriyasahoo/DSA/tree/master/3335-total-characters-in-string-after-transformations-i) |
+| [3700-number-of-zigzag-arrays-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/3700-number-of-zigzag-arrays-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pragyapriyasahoo/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3870-count-commas-in-range](https://github.com/pragyapriyasahoo/DSA/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/pragyapriyasahoo/DSA/tree/master/3871-count-commas-in-range-ii) |
